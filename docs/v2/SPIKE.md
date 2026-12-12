@@ -1,0 +1,2 @@
+# Isolated architecture spike plan
+Keep public/index.html unchanged. Prototype /v2/ separately. Pin TypeScript and Phaser versions after checking compatibility; build into public/v2 without replacing old assets. Verify touch input, resize, visibility pause, asset load failure, 30fps target on named midrange phone. Run npm test on legacy before and after. No dependencies installed or build run in this round.

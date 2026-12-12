@@ -1,0 +1,2 @@
+# Save migration contract
+Legacy save stays untouched. New schema v2 uses separate key, source fingerprint, migration receipt. Import unlocked breeds and validated nonnegative currency once; preserve legacy save for rollback. Never interpret a merge unit as an adopted pet without explicit player selection. Invalid JSON, unsupported version, quota failure must leave source intact. Test repeated migration, corrupt data, interrupted write, rollback. Actual legacy key and schema must be inspected before implementation.
