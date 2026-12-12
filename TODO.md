@@ -1,3 +1,15 @@
+# V2 任務
+- [ ] T001 15款競品逐一查證（3/15，已登錄15）
+- [ ] T002 競品留存、付費、負評與實測（部分資料）
+- [ ] T003 GDD 初稿審閱及完整化
+- [ ] T004 TDD spike 與架構驗證
+- [ ] T005 任務制度及完整分解（初稿已建）
+- [ ] T006 舊版回歸測試與基線
+- [ ] T007 TypeScript/Phaser 隔離入口 spike
+- [ ] T008 存檔遷移測試
+- [ ] T009 生命引擎純邏輯原型
+
+## 舊版任務保留
 # Tasks
 - [x] T001 repository and product scope
 - [ ] T002 core engine acceptance

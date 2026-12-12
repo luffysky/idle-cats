@@ -1,0 +1,2 @@
+# 生命引擎規格初稿
+Cat: id, breed, name, traits, needs, preferences, memories, relationships, position, action. Needs 0..100: hunger, thirst, energy, hygiene, fun, social. Utility score = need urgency * trait weight + context + preference - switching cost. 固定 seed 平手決策，最低行為持續時間，玩家互動可安全中斷。狀態 idle, walk, eat, drink, sleep, groom, play, greet, pet, explore, socialize. 家具提供 interaction slots；預約、釋放、超時，A* 網格避障，無路徑回退 idle。事件記憶有容量上限，記錄頻率與偏好，不使用 LLM。行為開始/結束事件驅動動畫及音效。驗收：兩貓不搶占同一槽；飢餓貓優先找食；睡眠不反覆切換；重載保持身分；無家具可用不死鎖。
