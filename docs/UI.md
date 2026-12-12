@@ -1,0 +1,1 @@
+Original screenshot is the visual baseline: cream/pink rounded track, four upgrade cards, three stats, three secondary actions. All action icons are original SVG, no emoji. Boost is a one-use per page session free prototype, not monetized. Browser visual acceptance pending.
