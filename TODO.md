@@ -1,0 +1,13 @@
+# Tasks
+- [x] T001 repository and product scope
+- [ ] T002 core engine acceptance
+- [ ] T003 original artwork and animation
+- [ ] T004 economy/map balance
+- [ ] T005 storage/offline acceptance
+- [ ] T006 real ads/payment adapter
+- [ ] T007 i18n/mobile/audio
+- [ ] T008 QA
+- [ ] T009 Vercel/cube1 integration
+- [ ] T010 storefront packages
+- [ ] T011 source licensing
+- [ ] T012 branded demo
